@@ -22,4 +22,9 @@ La empresa enfrenta varios desafíos fundamentales en su presencia en línea y l
 * ### Propuesta tecnológica 
 La propuesta tecnológica para la plataforma de gestión de eventos se centra en crear una aplicación web avanzada y centrada en el usuario para "Celebraciones Sarahy", que no tenía presencia en línea previamente. Se utilizan tecnologías de vanguardia como React JSX, SCSS y Redux, junto con Firebase para seguridad y escalabilidad. La personalización es clave, con un cuestionario detallado que genera planes personalizados basados en el presupuesto y preferencias del cliente. Esta propuesta busca establecer la presencia digital de la empresa y ofrecer una plataforma altamente personalizada, utilizando tecnología avanzada y enfocándose en la innovación constante para el éxito tanto de la empresa como de sus clientes en la planificación de eventos excepcionales.
 
-## Componente Técnico 
+### Funcionalidades del sitio web
+* Cotización de Eventos:
+Los usuarios pueden solicitar cotizaciones personalizadas para la planificación de eventos especiales, donde se proporciona un formulario interactivo para capturar los detalles del evento deseado.
+* Gestión de Eventos:
+Los clientes pueden administrar y dar seguimiento a la planificación de sus eventos desde sus perfiles.
+

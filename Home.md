@@ -1,8 +1,25 @@
 # Celebraciones Sarahy 
 ***
-
 ![Logo](https://res.cloudinary.com/dxgtmnjuq/image/upload/v1694666296/logoSarahyBlack_ocfwjb.png)
 
 Celebraciones Sarahy es un sitio web diseñado para ofrecer servicios de planificación y ejecución de eventos sociales y empresariales de alto nivel. La página web es una herramienta fundamental para promocionar los servicios de la empresa y brindar a los visitantes una experiencia en línea informativa y atractiva. 
 La página web tiene como objetivo que el usuario pueda explorar los servicios detallados y proyectos anteriores para inspirarse en sus próximas celebraciones. Además, puede obtener una cotización personalizada en línea en tiempo real, simplificando el proceso de planificación y toma de decisiones.
 ***
+
+## Componente Design Thinking 
+* ### Causa raíz del problemas y necesidades identificadas
+La empresa enfrenta varios desafíos fundamentales en su presencia en línea y la experiencia del cliente. Su falta de presencia sólida en Internet dificulta la búsqueda de sus servicios por parte de los clientes potenciales. Además, la información desactualizada y la falta de testimonios recientes en su sitio web afectan su credibilidad y capacidad para atraer nuevos clientes. Para destacar en un mercado altamente competitivo en línea, la empresa necesita una estrategia digital efectiva que incluya la promoción de microempresas asociadas, la creación de contenido fresco y un sistema de reserva más eficiente. También se busca ofrecer servicios personalizados a través de cotizaciones en línea y una experiencia interactiva, y garantizar la accesibilidad para llegar a un público diverso y amplio.
+
+* ### Identificación de los clientes potenciales. 
+1. Clientes que buscan planificación de eventos "llave en mano": Personas o empresas que desean un servicio completo, desde la planificación hasta la ejecución de eventos.
+2. Clientes que buscan servicios de decoración y diseño de eventos: Ofrecen diseño y decoración personalizados para una amplia gama de eventos.
+3. Clientes que buscan eventos a domicilio: Cubren eventos en hogares, exteriores o ubicaciones específicas.
+4. Clientes que buscan servicios de catering: Proveen servicios de catering para eventos sociales y empresariales.
+5. Clientes que valoran la preservación de la memoria: Ofrecen servicios de fotografía y filmación para eventos especiales.
+6. Empresas y profesionales para eventos empresariales: Planifican y ejecutan eventos corporativos de calidad, incluyendo conferencias, lanzamientos de productos y reuniones.
+7. Clientes en el sector educativo: Organizan eventos de graduación y ceremonias académicas, requiriendo coordinación de detalles personalizados para crear experiencias significativas.
+
+* ### Propuesta tecnológica 
+La propuesta tecnológica para la plataforma de gestión de eventos se centra en crear una aplicación web avanzada y centrada en el usuario para "Celebraciones Sarahy", que no tenía presencia en línea previamente. Se utilizan tecnologías de vanguardia como React JSX, SCSS y Redux, junto con Firebase para seguridad y escalabilidad. La personalización es clave, con un cuestionario detallado que genera planes personalizados basados en el presupuesto y preferencias del cliente. Esta propuesta busca establecer la presencia digital de la empresa y ofrecer una plataforma altamente personalizada, utilizando tecnología avanzada y enfocándose en la innovación constante para el éxito tanto de la empresa como de sus clientes en la planificación de eventos excepcionales.
+
+## Componente Técnico 

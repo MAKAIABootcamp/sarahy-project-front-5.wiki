@@ -49,7 +49,8 @@ Los usuarios pueden recibir asistencia técnica y obtener respuestas a sus consu
 El equipo de administración del sitio web tiene la capacidad de crear, editar y eliminar contenido relacionado con los servicios de planificación de eventos y las empresas asociadas.
 
 
-
+## Mockup del diseño 
+[Diseño_Figma](https://www.figma.com/file/SzQMgmLHU3NE4pBMVGLNBX/Demo-day---Makaia-%2F-mobile?type=design&node-id=0-1&mode=design&t=p25IVs9JXeVxjw0g-0)
 
 
 

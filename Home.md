@@ -23,22 +23,22 @@ La empresa enfrenta varios desafíos fundamentales en su presencia en línea y l
 La propuesta tecnológica para la plataforma de gestión de eventos se centra en crear una aplicación web avanzada y centrada en el usuario para "Celebraciones Sarahy", que no tenía presencia en línea previamente. Se utilizan tecnologías de vanguardia como React JSX, SCSS y Redux, junto con Firebase para seguridad y escalabilidad. La personalización es clave, con un cuestionario detallado que genera planes personalizados basados en el presupuesto y preferencias del cliente. Esta propuesta busca establecer la presencia digital de la empresa y ofrecer una plataforma altamente personalizada, utilizando tecnología avanzada y enfocándose en la innovación constante para el éxito tanto de la empresa como de sus clientes en la planificación de eventos excepcionales.
 
 ### Funcionalidades del sitio web
-* Cotización de Eventos:
+* **Cotización de Eventos:**
 Los usuarios pueden solicitar cotizaciones personalizadas para la planificación de eventos especiales, donde se proporciona un formulario interactivo para capturar los detalles del evento deseado.
-* Gestión de Eventos:
+* Gestión de Eventos:**
 Los clientes pueden administrar y dar seguimiento a la planificación de sus eventos desde sus perfiles, así como también se proporciona un panel de control que permite ver y modificar los detalles del evento.
-* Creación de Eventos Personalizados:
+* Creación de Eventos Personalizados:**
 Los usuarios tienen la capacidad de crear eventos personalizados según sus necesidades y preferencias y pueden elegir entre una variedad de opciones y servicios proporcionados por las empresas asociadas. 
-* Compartir Experiencias y Valoraciones:
+* Compartir Experiencias y Valoraciones:**
 Los usuarios pueden dejar comentarios y valoraciones sobre los servicios y experiencias proporcionados por las empresas. Esto permite a otros usuarios tomar decisiones informadas al seleccionar proveedores de servicios para sus eventos.
-* Registro y Autenticación de Usuarios:
+* Registro y Autenticación de Usuarios:**
 Los usuarios pueden registrarse en el sitio web para acceder a las funcionalidades avanzadas. La autenticación garantiza la seguridad de las cuentas de usuario y la privacidad de la información.
-* Interfaz Amigable:
+* Interfaz Amigable:**
 El sitio web presenta una interfaz amigable y fácil de usar para mejorar la experiencia del usuario. La navegación es intuitiva, lo que facilita a los usuarios encontrar la información y las funciones que necesitan.
-* Soporte al Cliente:
+* Soporte al Cliente:**
 Se proporciona información de contacto y un sistema de soporte para atender las preguntas y necesidades de los usuarios.
 Los usuarios pueden recibir asistencia técnica y obtener respuestas a sus consultas.
-* Gestión de Contenido:
+* Gestión de Contenido:**
 El equipo de administración del sitio web tiene la capacidad de crear, editar y eliminar contenido relacionado con los servicios de planificación de eventos y las empresas asociadas.
 
 
